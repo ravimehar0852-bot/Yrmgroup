@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plot Calculator | YMR Group, Jaipur</title><meta name="description" content="Calculate plot cost and monthly EMI with YMR Group.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<main><section class="page-head"><div class="wrap"><h1>Plot and EMI calculator</h1><p class="lead">Rates are per gaj (square yard). Check the final rate with our team.</p></div></section>
+<section><div class="wrap two"><form id="calc"><label>Project<select name="project"></select></label>
+<label>Rate per gaj (₹)<input type="number" name="rate" value="20000" min="0"></label>
+<label>Plot size (gaj)<input type="number" name="gaj" value="100" min="1"></label>
+<label>Down payment (%)<input type="number" name="down" value="30" min="0" max="100"></label>
+<label>Loan period (years)<input type="number" name="years" value="10" min="1" max="30"></label>
+<label>Interest rate (% per year)<input type="number" name="roi" value="9" min="0" step="0.1"></label></form>
+<div><div class="result" id="out" aria-live="polite"></div><p class="note">This is only an estimate. Loan terms depend on your bank.</p>
+<div class="row"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/917737676736?text=Hello%2C%20I%20used%20the%20calculator%20and%20want%20to%20discuss%20a%20plot">Discuss on WhatsApp</a></div></div></div></section></main>
+<script src="js/main.js"></script></body></html>
